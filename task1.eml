@@ -1,0 +1,286 @@
+Delivered-To: sudeepsgr654@gmail.com
+Received: by 2002:a05:6022:a1a4:b0:79:a4ea:73b2 with SMTP id cy36csp3072303lab;
+        Sun, 17 Aug 2025 10:54:20 -0700 (PDT)
+X-Received: by 2002:a05:6902:140d:b0:e90:6b79:23b3 with SMTP id 3f1490d57ef6-e93323b0151mr11888180276.12.1755453260525;
+        Sun, 17 Aug 2025 10:54:20 -0700 (PDT)
+ARC-Seal: i=1; a=rsa-sha256; t=1755453260; cv=none;
+        d=google.com; s=arc-20240605;
+        b=Ro5UGU4yfIU/jqoiSBWbll2un5tpgONYCM+lMC2ojHUasZZytkKWwIjXLHM1WV3mWP
+         0MfUyHZ6fcLMCXhHH1bbxp2tTY6ObSwiL5CX5m/hCdl6vzGdl0/swOVJUbVygp75pCK+
+         +Tq1exAZWE/PuvGOzvsF2dtTkiSGlFU7wzxTt3+fpHdPSLlq4A8yptFdKDQtfuth4kb5
+         5LdJQTgm7N4uoFLl0BQi1bs7r/RrS5s1NskS4vUgfCRtHsXWmkbRVT+fMdLVM9D88agg
+         4k2cCyCCWY5UVpQ9qD7/imJuRa4wH8XeAipwEu2WR2L7+YLVHDLY3WG5O0AevUTvtRoo
+         whAw==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;
+        h=to:subject:message-id:date:from:mime-version:dkim-signature;
+        bh=1tMghsbk33c5cb3JQHWUIKc7T8b/ESKv/E+o4infxgo=;
+        fh=6l2QwEJ3j5HmhawHjksgTwLCkyPP+dx/jMD0kQxuuuc=;
+        b=BPJSr19s/HjNA+0vHp29foaNsmn7D3ECs5uk6TpcQ8Bo1rl+8NqmiYRxNelh6OTdIo
+         MnGvbVAIDF4v9SjIzFBhD426lOn8NFtV2NDG+kM7xcpvaiDpPdk9vloxp1q5S5+CEjWY
+         4Su1vrrSGusV87zxkC6AJrd3WqRrWuQgHv4Ay49ycZyuF5yru1dftEwxsTK1IeN1JgHP
+         OIH1K317/eJhrHUDyjGUhgW48xNwo1QXGlscqggAhX3m14zOv75ut3QzhtMK/y0JCf0A
+         KNoNRUJhX7HzTNhbVFrYeilPGD9QxIPXmnBb0GQRvq6v9ZrH8hAK4kCaP3i+AMogPV51
+         9bjw==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Z7CzTnYK;
+       spf=pass (google.com: domain of hariniv085@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=hariniv085@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <hariniv085@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 3f1490d57ef6-e934d3c25fcsor938974276.6.2025.08.17.10.54.20
+        for <sudeepsgr654@gmail.com>
+        (Google Transport Security);
+        Sun, 17 Aug 2025 10:54:20 -0700 (PDT)
+Received-SPF: pass (google.com: domain of hariniv085@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20230601 header.b=Z7CzTnYK;
+       spf=pass (google.com: domain of hariniv085@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=hariniv085@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1755453260; x=1756058060; dara=google.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=1tMghsbk33c5cb3JQHWUIKc7T8b/ESKv/E+o4infxgo=;
+        b=Z7CzTnYKDJVqx+W5kxJQQX5DKP+7d3BSaQBB87gq+/QAUYIdqcz8tBK7Vd3l9nCk5+
+         L/O+nh3W3FPpjmSplTEBrAQWrAypkGptPnI5VIczmmZ3qTzAPItGEkPs6MTRG+Q4yiQi
+         X/xnrKofCZfweu7/DkrigH/pkB2u5B5X24eiAwFD6BgKuwT868C7s1y/Fzqt0DJxmcpn
+         C8WgQpO6LMsjxEpkYV+/TbZD6QQSal+fcEEPWdZIB2zShnCJ4IVCJBpAm8O6DphcqPIw
+         l+Zg4Yo7+cAQA3CK4J6S3fAmrsE5K340yvRtjZkn3ld6azeqravDfvQHFunfAXXGHLol
+         +ZqA==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1755453260; x=1756058060;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=1tMghsbk33c5cb3JQHWUIKc7T8b/ESKv/E+o4infxgo=;
+        b=vW045tPSQDIVZtVVkrjPf3hzXDAyjhPAsmO1NjJM6P/e1/kDOdg2Wu1jt5AGWlhGuX
+         Cf5BqWJHbJSyjj4pGy5LvfW0iiWSI2daLApD5OJ8x9HeUwWBxgEmx0myVpyXanWZb26j
+         Op4Ih6gyRHEsl1MxqHEALbsSOrmIGuble5JQG6JyvBfLmueonU4tB6kfa2PxdkO5p02K
+         A/FeHKcBh6Uo/XmcFhLaL1My+1kfSkV/PDdHjQ4ZCP83q3QSwa9AwcVQL4pLw2vi957I
+         /MUX/intjvAru5T2U4siWm4Kq+Vd3IzIgIx4AqeDY9Qx7/PJjoKSxeJvSmLpeXB0h5fR
+         SU/g==
+X-Gm-Message-State: AOJu0Yz/9sRPxnpcYU4cjXnZHGeMPtGH99lpGu7YH4TaREet+hdWNjYy
+	on8dueOdSjEUuS4xFfvhg4abrqoXpMK71ik1rW+Xs4NS2xWTSePA2BRsUwF1OWXDnKQoFI9ZCki
+	QJS2qxrDjUiEHdYLk4lP0l7m+T0ywWQDf3fDYIpg=
+X-Gm-Gg: ASbGnctyy5kd9w0N7zkKpDxVgjDiURS+B6iEufzSfy1vux2Ir34ChGSaUOdsZlRs6o1
+	V6GNrNu9Zg91aceI8DSoFc1IZv0ZSlSiSe2m7KJYdPySIEBNCSyhxJKBWH2vaYIaPl9mjAHoJtp
+	fgm5UOggt495A2O7dj3R6t8zNbnkLwi5CNC9IlNqPbo3j64jqhFPVIWGh692s2DCJO0zOOIDYDz
+	JjIc0uvqrvSCGqkFEX+QDt3nd3nL7eyjxgWKzyMuw==
+X-Google-Smtp-Source: AGHT+IG/ndjguXk7wEVVYal+XEoWYgVgIaeqcBBM5y5XCeKiJ+T1bKlC6bSuVIpVXgrTgGfbVU/DoAaey4E/7eIlnhc=
+X-Received: by 2002:a05:6902:1146:b0:e93:4610:5a26 with SMTP id
+ 3f1490d57ef6-e9346105af8mr6079626276.34.1755453259805; Sun, 17 Aug 2025
+ 10:54:19 -0700 (PDT)
+MIME-Version: 1.0
+From: Harini V <hariniv085@gmail.com>
+Date: Sun, 17 Aug 2025 23:24:08 +0530
+X-Gm-Features: Ac12FXwqs-qCVZQHsQJQ5XVl4r17YyB1tdJM79Bup2iuwQS45rBAU6GnN_5vI7Y
+Message-ID: <CAN==WAcinSxQ3HkQHr5NXQfF+N-vg8nryiydQvpjAsyZwr4JJA@mail.gmail.com>
+Subject: task1
+To: Sudeepa U <sudeepsgr654@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000f87607063c934f1d"
+
+--000000000000f87607063c934f1d
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+import streamlit as st
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
+
+# Sample Dataset
+def load_data():
+    data =3D {
+        'square_feet': [1500, 1800, 2400, 3000, 3500, 1000, 1200, 1100, 200=
+0,
+2500],
+        'bedrooms':     [3,    4,    3,    5,    4,    2,    3,    2,    4,
+   4],
+        'bathrooms':    [2,    3,    2,    4,    3,    1,    2,    1,    3,
+   2],
+        'price':        [300000, 400000, 450000, 600000, 620000, 200000,
+250000, 230000, 500000, 550000]
+    }
+    return pd.DataFrame(data)
+
+# Train Model
+def train_model(data):
+    X =3D data[['square_feet', 'bedrooms', 'bathrooms']]
+    y =3D data['price']
+    model =3D LinearRegression()
+    model.fit(X, y)
+    return model
+
+# Streamlit App
+def main():
+    st.title("=F0=9F=8F=A1 House Price Prediction App")
+    st.write("This app predicts the price of a house based on square
+footage, number of bedrooms, and bathrooms.")
+
+    data =3D load_data()
+    model =3D train_model(data)
+
+    st.subheader("=F0=9F=93=8A Enter House Details")
+
+    square_feet =3D st.number_input("Square Footage", min_value=3D500, max_=
+value
+=3D10000, value=3D1500)
+    bedrooms =3D st.slider("Number of Bedrooms", 1, 10, 3)
+    bathrooms =3D st.slider("Number of Bathrooms", 1, 10, 2)
+
+    if st.button("Predict Price"):
+        input_data =3D pd.DataFrame({
+            'square_feet': [square_feet],
+            'bedrooms': [bedrooms],
+            'bathrooms': [bathrooms]
+        })
+
+        prediction =3D model.predict(input_data)[0]
+        st.success(f"Estimated Price: =F0=9F=92=B2{int(prediction):,}")
+
+    st.markdown("---")
+    st.subheader("=F0=9F=94=8D Model Coefficients")
+    coeffs =3D pd.DataFrame({
+        "Feature": ['Square Feet', 'Bedrooms', 'Bathrooms'],
+        "Coefficient": model.coef_
+    })
+    st.dataframe(coeffs)
+
+if __name__ =3D=3D "__main__":
+    main()
+
+--000000000000f87607063c934f1d
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div dir=3D"ltr"><div style=3D"color:rgb(255,255,255);background-color:rgb(=
+0,0,0);font-family:Consolas,&quot;Courier New&quot;,monospace;font-size:14p=
+x;line-height:19px;white-space:pre"><div><span style=3D"color:rgb(197,134,1=
+92)">import</span> streamlit <span style=3D"color:rgb(86,156,214)">as</span=
+> st</div><div><span style=3D"color:rgb(197,134,192)">import</span> pandas =
+<span style=3D"color:rgb(86,156,214)">as</span> pd</div><div><span style=3D=
+"color:rgb(197,134,192)">from</span> sklearn.linear_model <span style=3D"co=
+lor:rgb(197,134,192)">import</span> LinearRegression</div><div><span style=
+=3D"color:rgb(197,134,192)">from</span> sklearn.model_selection <span style=
+=3D"color:rgb(197,134,192)">import</span> train_test_split</div><br><div><s=
+pan style=3D"color:rgb(124,166,104)"># Sample Dataset</span></div><div><spa=
+n style=3D"color:rgb(86,156,214)">def</span> <span style=3D"color:rgb(220,2=
+20,170)">load_data</span>():</div><div>=C2=A0 =C2=A0 data <span style=3D"co=
+lor:rgb(212,212,212)">=3D</span> {</div><div><span style=3D"color:rgb(156,2=
+20,254)">=C2=A0 =C2=A0 =C2=A0 =C2=A0 </span><span style=3D"color:rgb(206,14=
+5,120)">&#39;square_feet&#39;</span>: [<span style=3D"color:rgb(181,206,168=
+)">1500</span>, <span style=3D"color:rgb(181,206,168)">1800</span>, <span s=
+tyle=3D"color:rgb(181,206,168)">2400</span>, <span style=3D"color:rgb(181,2=
+06,168)">3000</span>, <span style=3D"color:rgb(181,206,168)">3500</span>, <=
+span style=3D"color:rgb(181,206,168)">1000</span>, <span style=3D"color:rgb=
+(181,206,168)">1200</span>, <span style=3D"color:rgb(181,206,168)">1100</sp=
+an>, <span style=3D"color:rgb(181,206,168)">2000</span>, <span style=3D"col=
+or:rgb(181,206,168)">2500</span>],</div><div><span style=3D"color:rgb(156,2=
+20,254)">=C2=A0 =C2=A0 =C2=A0 =C2=A0 </span><span style=3D"color:rgb(206,14=
+5,120)">&#39;bedrooms&#39;</span>: =C2=A0 =C2=A0 [<span style=3D"color:rgb(=
+181,206,168)">3</span>, =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)"=
+>4</span>, =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)">3</span>, =
+=C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)">5</span>, =C2=A0 =C2=A0=
+<span style=3D"color:rgb(181,206,168)">4</span>, =C2=A0 =C2=A0<span style=
+=3D"color:rgb(181,206,168)">2</span>, =C2=A0 =C2=A0<span style=3D"color:rgb=
+(181,206,168)">3</span>, =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)=
+">2</span>, =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)">4</span>, =
+=C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)">4</span>],</div><div><s=
+pan style=3D"color:rgb(156,220,254)">=C2=A0 =C2=A0 =C2=A0 =C2=A0 </span><sp=
+an style=3D"color:rgb(206,145,120)">&#39;bathrooms&#39;</span>: =C2=A0 =C2=
+=A0[<span style=3D"color:rgb(181,206,168)">2</span>, =C2=A0 =C2=A0<span sty=
+le=3D"color:rgb(181,206,168)">3</span>, =C2=A0 =C2=A0<span style=3D"color:r=
+gb(181,206,168)">2</span>, =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,16=
+8)">4</span>, =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)">3</span>,=
+ =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168)">1</span>, =C2=A0 =C2=
+=A0<span style=3D"color:rgb(181,206,168)">2</span>, =C2=A0 =C2=A0<span styl=
+e=3D"color:rgb(181,206,168)">1</span>, =C2=A0 =C2=A0<span style=3D"color:rg=
+b(181,206,168)">3</span>, =C2=A0 =C2=A0<span style=3D"color:rgb(181,206,168=
+)">2</span>],</div><div><span style=3D"color:rgb(156,220,254)">=C2=A0 =C2=
+=A0 =C2=A0 =C2=A0 </span><span style=3D"color:rgb(206,145,120)">&#39;price&=
+#39;</span>: =C2=A0 =C2=A0 =C2=A0 =C2=A0[<span style=3D"color:rgb(181,206,1=
+68)">300000</span>, <span style=3D"color:rgb(181,206,168)">400000</span>, <=
+span style=3D"color:rgb(181,206,168)">450000</span>, <span style=3D"color:r=
+gb(181,206,168)">600000</span>, <span style=3D"color:rgb(181,206,168)">6200=
+00</span>, <span style=3D"color:rgb(181,206,168)">200000</span>, <span styl=
+e=3D"color:rgb(181,206,168)">250000</span>, <span style=3D"color:rgb(181,20=
+6,168)">230000</span>, <span style=3D"color:rgb(181,206,168)">500000</span>=
+, <span style=3D"color:rgb(181,206,168)">550000</span>]</div><div>=C2=A0 =
+=C2=A0 }</div><div>=C2=A0 =C2=A0 <span style=3D"color:rgb(197,134,192)">ret=
+urn</span> pd.DataFrame(data)</div><br><div><span style=3D"color:rgb(124,16=
+6,104)"># Train Model</span></div><div><span style=3D"color:rgb(86,156,214)=
+">def</span> <span style=3D"color:rgb(220,220,170)">train_model</span>(<spa=
+n style=3D"color:rgb(156,220,254)">data</span>):</div><div>=C2=A0 =C2=A0 X =
+<span style=3D"color:rgb(212,212,212)">=3D</span> data[[<span style=3D"colo=
+r:rgb(206,145,120)">&#39;square_feet&#39;</span>, <span style=3D"color:rgb(=
+206,145,120)">&#39;bedrooms&#39;</span>, <span style=3D"color:rgb(206,145,1=
+20)">&#39;bathrooms&#39;</span>]]</div><div>=C2=A0 =C2=A0 y <span style=3D"=
+color:rgb(212,212,212)">=3D</span> data[<span style=3D"color:rgb(206,145,12=
+0)">&#39;price&#39;</span>]</div><div>=C2=A0 =C2=A0 model <span style=3D"co=
+lor:rgb(212,212,212)">=3D</span> LinearRegression()</div><div>=C2=A0 =C2=A0=
+ model.fit(X, y)</div><div>=C2=A0 =C2=A0 <span style=3D"color:rgb(197,134,1=
+92)">return</span> model</div><br><div><span style=3D"color:rgb(124,166,104=
+)"># Streamlit App</span></div><div><span style=3D"color:rgb(86,156,214)">d=
+ef</span> <span style=3D"color:rgb(220,220,170)">main</span>():</div><div>=
+=C2=A0 =C2=A0 st.title(<span style=3D"color:rgb(206,145,120)">&quot;=F0=9F=
+=8F=A1 House Price Prediction App&quot;</span>)</div><div>=C2=A0 =C2=A0 st.=
+write(<span style=3D"color:rgb(206,145,120)">&quot;This app predicts the pr=
+ice of a house based on square footage, number of bedrooms, and bathrooms.&=
+quot;</span>)</div><br><div>=C2=A0 =C2=A0 data <span style=3D"color:rgb(212=
+,212,212)">=3D</span> load_data()</div><div>=C2=A0 =C2=A0 model <span style=
+=3D"color:rgb(212,212,212)">=3D</span> train_model(data)</div><br><div>=C2=
+=A0 =C2=A0 st.subheader(<span style=3D"color:rgb(206,145,120)">&quot;=F0=9F=
+=93=8A Enter House Details&quot;</span>)</div><br><div>=C2=A0 =C2=A0 square=
+_feet <span style=3D"color:rgb(212,212,212)">=3D</span> st.number_input(<sp=
+an style=3D"color:rgb(206,145,120)">&quot;Square Footage&quot;</span>, <spa=
+n style=3D"color:rgb(156,220,254)">min_value</span><span style=3D"color:rgb=
+(212,212,212)">=3D</span><span style=3D"color:rgb(181,206,168)">500</span>,=
+ <span style=3D"color:rgb(156,220,254)">max_value</span><span style=3D"colo=
+r:rgb(212,212,212)">=3D</span><span style=3D"color:rgb(181,206,168)">10000<=
+/span>, <span style=3D"color:rgb(156,220,254)">value</span><span style=3D"c=
+olor:rgb(212,212,212)">=3D</span><span style=3D"color:rgb(181,206,168)">150=
+0</span>)</div><div>=C2=A0 =C2=A0 bedrooms <span style=3D"color:rgb(212,212=
+,212)">=3D</span> st.slider(<span style=3D"color:rgb(206,145,120)">&quot;Nu=
+mber of Bedrooms&quot;</span>, <span style=3D"color:rgb(181,206,168)">1</sp=
+an>, <span style=3D"color:rgb(181,206,168)">10</span>, <span style=3D"color=
+:rgb(181,206,168)">3</span>)</div><div>=C2=A0 =C2=A0 bathrooms <span style=
+=3D"color:rgb(212,212,212)">=3D</span> st.slider(<span style=3D"color:rgb(2=
+06,145,120)">&quot;Number of Bathrooms&quot;</span>, <span style=3D"color:r=
+gb(181,206,168)">1</span>, <span style=3D"color:rgb(181,206,168)">10</span>=
+, <span style=3D"color:rgb(181,206,168)">2</span>)</div><br><div>=C2=A0 =C2=
+=A0 <span style=3D"color:rgb(197,134,192)">if</span> st.button(<span style=
+=3D"color:rgb(206,145,120)">&quot;Predict Price&quot;</span>):</div><div>=
+=C2=A0 =C2=A0 =C2=A0 =C2=A0 input_data <span style=3D"color:rgb(212,212,212=
+)">=3D</span> pd.DataFrame({</div><div><span style=3D"color:rgb(156,220,254=
+)">=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 </span><span style=3D"color:rg=
+b(206,145,120)">&#39;square_feet&#39;</span>: [square_feet],</div><div><spa=
+n style=3D"color:rgb(156,220,254)">=C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 =C2=
+=A0 </span><span style=3D"color:rgb(206,145,120)">&#39;bedrooms&#39;</span>=
+: [bedrooms],</div><div><span style=3D"color:rgb(156,220,254)">=C2=A0 =C2=
+=A0 =C2=A0 =C2=A0 =C2=A0 =C2=A0 </span><span style=3D"color:rgb(206,145,120=
+)">&#39;bathrooms&#39;</span>: [bathrooms]</div><div>=C2=A0 =C2=A0 =C2=A0 =
+=C2=A0 })</div><br><div>=C2=A0 =C2=A0 =C2=A0 =C2=A0 prediction <span style=
+=3D"color:rgb(212,212,212)">=3D</span> model.predict(input_data)[<span styl=
+e=3D"color:rgb(181,206,168)">0</span>]</div><div>=C2=A0 =C2=A0 =C2=A0 =C2=
+=A0 st.success(f<span style=3D"color:rgb(206,145,120)">&quot;Estimated Pric=
+e: =F0=9F=92=B2{int(prediction):,}&quot;</span>)</div><br><div>=C2=A0 =C2=
+=A0 st.markdown(<span style=3D"color:rgb(206,145,120)">&quot;---&quot;</spa=
+n>)</div><div>=C2=A0 =C2=A0 st.subheader(<span style=3D"color:rgb(206,145,1=
+20)">&quot;=F0=9F=94=8D Model Coefficients&quot;</span>)</div><div>=C2=A0 =
+=C2=A0 coeffs <span style=3D"color:rgb(212,212,212)">=3D</span> pd.DataFram=
+e({</div><div><span style=3D"color:rgb(156,220,254)">=C2=A0 =C2=A0 =C2=A0 =
+=C2=A0 </span><span style=3D"color:rgb(206,145,120)">&quot;Feature&quot;</s=
+pan>: [<span style=3D"color:rgb(206,145,120)">&#39;Square Feet&#39;</span>,=
+ <span style=3D"color:rgb(206,145,120)">&#39;Bedrooms&#39;</span>, <span st=
+yle=3D"color:rgb(206,145,120)">&#39;Bathrooms&#39;</span>],</div><div><span=
+ style=3D"color:rgb(156,220,254)">=C2=A0 =C2=A0 =C2=A0 =C2=A0 </span><span =
+style=3D"color:rgb(206,145,120)">&quot;Coefficient&quot;</span>: model.coef=
+_</div><div>=C2=A0 =C2=A0 })</div><div>=C2=A0 =C2=A0 st.dataframe(coeffs)</=
+div><br><div><span style=3D"color:rgb(197,134,192)">if</span> <span style=
+=3D"color:rgb(156,220,254)">__name__</span> <span style=3D"color:rgb(212,21=
+2,212)">=3D=3D</span> <span style=3D"color:rgb(206,145,120)">&quot;__main__=
+&quot;</span>:</div><div>=C2=A0 =C2=A0 main()</div><br></div></div>
+
+--000000000000f87607063c934f1d--
